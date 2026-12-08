@@ -1,26 +1,26 @@
-<svg class="npd" viewBox="0 0 784 344" role="img" aria-labelledby="vm-title vm-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:784px;height:auto;display:block;margin:1em auto">
+<svg class="npd-vm" viewBox="0 0 784 344" role="img" aria-labelledby="vm-title vm-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:784px;height:auto;display:block;margin:1em auto">
 <title id="vm-title">Each CI job runs on a fresh virtual machine</title>
 <desc id="vm-desc">Every job, for example lint, test 3.11, test 3.13 and bambu, gets its own virtual machine, and they run in parallel. Inside one job: 1, GitHub creates a new VM from the ubuntu-26.04 image; 2, git, compilers and Python are already there; 3, the run installs uv, the Python packages, Verilator and Bambu; 4, it runs the checks; 5, the VM is deleted and nothing is kept. Only the GitHub cache of uv's package downloads survives between runs: it is restored at step 3, keyed on uv.lock, and saved again when uv.lock changes.</desc>
 <style>
-.npd{--cld-f:#EEEDFE;--cld-s:#534AB7;--cld-t:#3C3489;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--gry-f:#F1EFE8;--gry-s:#5F5E5A;--gry-t:#2C2C2A;--cld-p:#7F77DD;--edge:#5F5E5A;--lbl:#444441;--bg:var(--md-default-bg-color,#fff);font-family:var(--md-text-font-family,inherit)}
-[data-md-color-scheme="slate"] .npd{--cld-f:#3C3489;--cld-s:#AFA9EC;--cld-t:#EEEDFE;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--gry-f:#444441;--gry-s:#B4B2A9;--gry-t:#F1EFE8;--cld-p:#AFA9EC;--edge:#B4B2A9;--lbl:#D3D1C7}
-.npd .cld{fill:var(--cld-f);stroke:var(--cld-s);stroke-width:1}
-.npd .out{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
-.npd .gry{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1}
-.npd .tc{fill:var(--cld-t)}.npd .to{fill:var(--out-t)}.npd .tg{fill:var(--gry-t)}
-.npd .nc{fill:var(--cld-s)}.npd .ng{fill:var(--gry-s)}
-.npd .ntc{fill:var(--cld-f);font-size:12px;font-weight:700}.npd .ntg{fill:var(--gry-f);font-size:12px;font-weight:700}
-.npd text{font-size:14px;text-anchor:middle}
-.npd .b{font-size:15px;font-weight:600}
-.npd .fr{fill:var(--bg);stroke:var(--cld-p);stroke-dasharray:5 4}
-.npd .frb{fill:var(--bg);stroke:var(--cld-p);stroke-dasharray:5 4;opacity:.75}
-.npd .ptc{fill:var(--cld-p);font-size:15px;text-anchor:start}
-.npd .pts{fill:var(--cld-p);font-size:13px;text-anchor:start}
-.npd .e{fill:none;stroke:var(--edge);stroke-width:1.5}
-.npd .eg{fill:none;stroke:var(--out-s);stroke-width:1.5;stroke-dasharray:4 3}
-.npd .ah{fill:var(--edge)}.npd .ahg{fill:var(--out-s)}
-.npd .lg{fill:var(--out-s);font-size:13px}
-.npd .lb{fill:var(--lbl);font-size:13px}
+.npd-vm{--cld-f:#EEEDFE;--cld-s:#534AB7;--cld-t:#3C3489;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--gry-f:#F1EFE8;--gry-s:#5F5E5A;--gry-t:#2C2C2A;--cld-p:#7F77DD;--edge:#5F5E5A;--lbl:#444441;--bg:var(--md-default-bg-color,#fff);font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd-vm{--cld-f:#3C3489;--cld-s:#AFA9EC;--cld-t:#EEEDFE;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--gry-f:#444441;--gry-s:#B4B2A9;--gry-t:#F1EFE8;--cld-p:#AFA9EC;--edge:#B4B2A9;--lbl:#D3D1C7}
+.npd-vm .cld{fill:var(--cld-f);stroke:var(--cld-s);stroke-width:1}
+.npd-vm .out{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
+.npd-vm .gry{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1}
+.npd-vm .tc{fill:var(--cld-t)}.npd-vm .to{fill:var(--out-t)}.npd-vm .tg{fill:var(--gry-t)}
+.npd-vm .nc{fill:var(--cld-s)}.npd-vm .ng{fill:var(--gry-s)}
+.npd-vm .ntc{fill:var(--cld-f);font-size:12px;font-weight:700}.npd-vm .ntg{fill:var(--gry-f);font-size:12px;font-weight:700}
+.npd-vm text{font-size:14px;text-anchor:middle}
+.npd-vm .b{font-size:15px;font-weight:600}
+.npd-vm .fr{fill:var(--bg);stroke:var(--cld-p);stroke-dasharray:5 4}
+.npd-vm .frb{fill:var(--bg);stroke:var(--cld-p);stroke-dasharray:5 4;opacity:.75}
+.npd-vm .ptc{fill:var(--cld-p);font-size:15px;text-anchor:start}
+.npd-vm .pts{fill:var(--cld-p);font-size:13px;text-anchor:start}
+.npd-vm .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd-vm .eg{fill:none;stroke:var(--out-s);stroke-width:1.5;stroke-dasharray:4 3}
+.npd-vm .ah{fill:var(--edge)}.npd-vm .ahg{fill:var(--out-s)}
+.npd-vm .lg{fill:var(--out-s);font-size:13px}
+.npd-vm .lb{fill:var(--lbl);font-size:13px}
 </style>
 <defs>
 <marker id="vm-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>

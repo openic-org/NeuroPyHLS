@@ -1,31 +1,31 @@
-<svg class="npd" viewBox="0 0 792 522" role="img" aria-labelledby="al-title al-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:792px;height:auto;display:block;margin:1em auto">
+<svg class="npd-al" viewBox="0 0 792 522" role="img" aria-labelledby="al-title al-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:792px;height:auto;display:block;margin:1em auto">
 <title id="al-title">Layout of the Algorithm Atlas page</title>
 <desc id="al-desc">A wireframe of the atlas with four numbered regions. 1, the header: title, totals and SpikeInterface commit, and the view switch with two tabs, By algorithm and By library, API or primitive. 2, on the left, the list: a search box and items grouped by type; by_channel is selected. Clicking an item fills 3, the details panel on the right: a summary card with name, type, entry point and own code; 4, the call-depth control, with the choices own code, up to 1, 2 or 3 calls; the counts of functions, libraries, API symbols and primitives; and the sections for related algorithms, libraries, API symbols, Python primitives and internal functions.</desc>
 <style>
-.npd{--loc-f:#E6F1FB;--loc-s:#185FA5;--loc-t:#0C447C;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--gry-f:#F1EFE8;--gry-s:#5F5E5A;--gry-t:#2C2C2A;--edge:#5F5E5A;--mut:#5F5E5A;--bg:var(--md-default-bg-color,#fff);font-family:var(--md-text-font-family,inherit)}
-[data-md-color-scheme="slate"] .npd{--loc-f:#0C447C;--loc-s:#85B7EB;--loc-t:#E6F1FB;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--gry-f:#444441;--gry-s:#B4B2A9;--gry-t:#F1EFE8;--edge:#B4B2A9;--mut:#B4B2A9}
-.npd text{font-size:14px;text-anchor:start}
-.npd .frame{fill:var(--bg);stroke:var(--gry-s);stroke-width:1.5}
-.npd .hd{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1}
-.npd .ls{fill:var(--loc-f);stroke:var(--loc-s);stroke-width:1}
-.npd .dt{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
-.npd .card{fill:var(--bg);stroke:var(--out-s);stroke-width:1}
-.npd .inp{fill:var(--bg);stroke:var(--loc-s);stroke-width:1}
-.npd .sel{fill:var(--bg);stroke:var(--loc-s);stroke-width:1.5}
-.npd .ton{fill:var(--gry-s)}.npd .toff{fill:var(--bg);stroke:var(--gry-s);stroke-width:1}
-.npd .son{fill:var(--out-s)}.npd .soff{fill:var(--bg);stroke:var(--out-s);stroke-width:1}
-.npd .tg{fill:var(--gry-t)}.npd .tl{fill:var(--loc-t)}.npd .to{fill:var(--out-t)}
-.npd .mut{fill:var(--mut);font-size:13px}
-.npd .on{fill:var(--bg);font-weight:600}
-.npd .c{text-anchor:middle}
-.npd .ttl{font-size:17px;font-weight:700}
-.npd .b{font-size:15px;font-weight:600}
-.npd .cap{font-size:12px;font-weight:700;letter-spacing:.04em}
-.npd .s{font-size:13px}
-.npd .bg{fill:var(--gry-s)}.npd .bl{fill:var(--loc-s)}.npd .bo{fill:var(--out-s)}
-.npd .bt{fill:var(--bg);font-size:13px;font-weight:700;text-anchor:middle}
-.npd .e{fill:none;stroke:var(--edge);stroke-width:1.5}
-.npd .ah{fill:var(--edge)}
+.npd-al{--loc-f:#E6F1FB;--loc-s:#185FA5;--loc-t:#0C447C;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--gry-f:#F1EFE8;--gry-s:#5F5E5A;--gry-t:#2C2C2A;--edge:#5F5E5A;--mut:#5F5E5A;--bg:var(--md-default-bg-color,#fff);font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd-al{--loc-f:#0C447C;--loc-s:#85B7EB;--loc-t:#E6F1FB;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--gry-f:#444441;--gry-s:#B4B2A9;--gry-t:#F1EFE8;--edge:#B4B2A9;--mut:#B4B2A9}
+.npd-al text{font-size:14px;text-anchor:start}
+.npd-al .frame{fill:var(--bg);stroke:var(--gry-s);stroke-width:1.5}
+.npd-al .hd{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1}
+.npd-al .ls{fill:var(--loc-f);stroke:var(--loc-s);stroke-width:1}
+.npd-al .dt{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
+.npd-al .card{fill:var(--bg);stroke:var(--out-s);stroke-width:1}
+.npd-al .inp{fill:var(--bg);stroke:var(--loc-s);stroke-width:1}
+.npd-al .sel{fill:var(--bg);stroke:var(--loc-s);stroke-width:1.5}
+.npd-al .ton{fill:var(--gry-s)}.npd-al .toff{fill:var(--bg);stroke:var(--gry-s);stroke-width:1}
+.npd-al .son{fill:var(--out-s)}.npd-al .soff{fill:var(--bg);stroke:var(--out-s);stroke-width:1}
+.npd-al .tg{fill:var(--gry-t)}.npd-al .tl{fill:var(--loc-t)}.npd-al .to{fill:var(--out-t)}
+.npd-al .mut{fill:var(--mut);font-size:13px}
+.npd-al .on{fill:var(--bg);font-weight:600}
+.npd-al .c{text-anchor:middle}
+.npd-al .ttl{font-size:17px;font-weight:700}
+.npd-al .b{font-size:15px;font-weight:600}
+.npd-al .cap{font-size:12px;font-weight:700;letter-spacing:.04em}
+.npd-al .s{font-size:13px}
+.npd-al .bg{fill:var(--gry-s)}.npd-al .bl{fill:var(--loc-s)}.npd-al .bo{fill:var(--out-s)}
+.npd-al .bt{fill:var(--bg);font-size:13px;font-weight:700;text-anchor:middle}
+.npd-al .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd-al .ah{fill:var(--edge)}
 </style>
 <defs>
 <marker id="al-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
