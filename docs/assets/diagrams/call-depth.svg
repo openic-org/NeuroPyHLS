@@ -1,0 +1,74 @@
+<svg class="npd" viewBox="0 0 762 296" role="img" aria-labelledby="cd-title cd-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:762px;height:auto;display:block;margin:1em auto">
+<title id="cd-title">Call depth in the Algorithm Atlas</title>
+<desc id="cd-desc">Four levels of calls, with bandpass_filter as the example. Depth 0 is the algorithm's own code, bandpass_filter. Depth 1, one call away, is the functions it calls: scipy.signal.iirfilter, which designs the filter. Depth 2, two calls away: sosfilt, which actually filters the signal, in the shared FilterRecording code. Depth 3: shared infrastructure such as checks and logging. The depth buttons are cumulative: own code shows depth 0; up to 1 call shows depths 0 and 1; up to 2 calls shows 0 to 2; up to 3 calls shows 0 to 3.</desc>
+<style>
+.npd{--d0:#2f4fcf;--d1:#6c84e0;--d2:#a3b2ec;--d3:#ccd4f3;--d0t:#fff;--d1t:#fff;--d2t:#1a1f3d;--d3t:#1a1f3d;--txt:#2C2C2A;--mut:#5F5E5A;--edge:#5F5E5A;--bg:var(--md-default-bg-color,#fff);font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd{--d0:#8ea2ff;--d1:#6a7cc8;--d2:#4a5893;--d3:#353f69;--d0t:#14183a;--d1t:#fff;--d2t:#fff;--d3t:#fff;--txt:#F1EFE8;--mut:#B4B2A9;--edge:#B4B2A9}
+.npd text{font-size:14px;text-anchor:middle;fill:var(--txt)}
+.npd .bx{fill:var(--bg);stroke-width:2}
+.npd .b{font-size:15px;font-weight:600}
+.npd .m{fill:var(--mut);font-size:13px}
+.npd .code{font-family:var(--md-code-font-family,monospace);font-size:13px;font-weight:600}
+.npd .dv{stroke:var(--mut);stroke-width:.75;stroke-dasharray:3 3}
+.npd .bt{font-size:13px;font-weight:700}
+.npd .lbl{font-size:13px;font-weight:600;text-anchor:end}
+.npd .cap{fill:var(--mut);font-size:13px;text-anchor:start}
+.npd .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd .ah{fill:var(--edge)}
+</style>
+<defs>
+<marker id="cd-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
+</defs>
+<!-- depth boxes -->
+<rect class="bx" x="12" y="20" width="160" height="112" rx="6" style="stroke:var(--d0)"/>
+<text class="b" x="92" y="48">own code</text><text class="m" x="92" y="67">the algorithm itself</text>
+<line class="dv" x1="24" y1="80" x2="160" y2="80"/>
+<text class="code" x="92" y="102">bandpass_filter</text><text class="m" x="92" y="120">entry point</text>
+<circle cx="12" cy="20" r="12" style="fill:var(--d0)"/><text class="bt" x="12" y="25" style="fill:var(--d0t)">0</text>
+
+<rect class="bx" x="206" y="20" width="160" height="112" rx="6" style="stroke:var(--d1)"/>
+<text class="b" x="286" y="48">1 call away</text><text class="m" x="286" y="67">functions it calls</text>
+<line class="dv" x1="218" y1="80" x2="354" y2="80"/>
+<text class="code" x="286" y="102">iirfilter</text><text class="m" x="286" y="120">designs the filter</text>
+<circle cx="206" cy="20" r="12" style="fill:var(--d1)"/><text class="bt" x="206" y="25" style="fill:var(--d1t)">1</text>
+
+<rect class="bx" x="400" y="20" width="160" height="112" rx="6" style="stroke:var(--d2)"/>
+<text class="b" x="480" y="48">2 calls away</text><text class="m" x="480" y="67">functions they call</text>
+<line class="dv" x1="412" y1="80" x2="548" y2="80"/>
+<text class="code" x="480" y="102">sosfilt</text><text class="m" x="480" y="120">filters the signal</text>
+<circle cx="400" cy="20" r="12" style="fill:var(--d2)"/><text class="bt" x="400" y="25" style="fill:var(--d2t)">2</text>
+
+<rect class="bx" x="594" y="20" width="160" height="112" rx="6" style="stroke:var(--d3)"/>
+<text class="b" x="674" y="48">3 calls away</text><text class="m" x="674" y="67">and so on</text>
+<line class="dv" x1="606" y1="80" x2="742" y2="80"/>
+<text class="m" x="674" y="102" style="fill:var(--txt)">checks, logging</text><text class="m" x="674" y="120">not needed in hardware</text>
+<circle cx="594" cy="20" r="12" style="fill:var(--d3)"/><text class="bt" x="594" y="25" style="fill:var(--d3t)">3</text>
+
+<line class="e" x1="173" y1="76" x2="202" y2="76" marker-end="url(#cd-ah)"/>
+<line class="e" x1="367" y1="76" x2="396" y2="76" marker-end="url(#cd-ah)"/>
+<line class="e" x1="561" y1="76" x2="590" y2="76" marker-end="url(#cd-ah)"/>
+<!-- what each button includes -->
+<text class="cap" x="12" y="164">What each depth button shows: every level up to its own</text>
+<g>
+<rect x="12" y="174" width="173" height="22" style="fill:var(--d0)"/>
+<text class="lbl" x="177" y="190" style="fill:var(--d0t)">own code</text>
+</g>
+<g>
+<rect x="12" y="204" width="173" height="22" style="fill:var(--d0)"/>
+<rect x="187" y="204" width="192" height="22" style="fill:var(--d1)"/>
+<text class="lbl" x="371" y="220" style="fill:var(--d1t)">≤ 1 call</text>
+</g>
+<g>
+<rect x="12" y="234" width="173" height="22" style="fill:var(--d0)"/>
+<rect x="187" y="234" width="192" height="22" style="fill:var(--d1)"/>
+<rect x="381" y="234" width="192" height="22" style="fill:var(--d2)"/>
+<text class="lbl" x="565" y="250" style="fill:var(--d2t)">≤ 2 calls</text>
+</g>
+<g>
+<rect x="12" y="264" width="173" height="22" style="fill:var(--d0)"/>
+<rect x="187" y="264" width="192" height="22" style="fill:var(--d1)"/>
+<rect x="381" y="264" width="192" height="22" style="fill:var(--d2)"/>
+<rect x="575" y="264" width="179" height="22" style="fill:var(--d3)"/>
+<text class="lbl" x="746" y="280" style="fill:var(--d3t)">≤ 3 calls</text>
+</g>
+</svg>

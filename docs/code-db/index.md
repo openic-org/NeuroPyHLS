@@ -4,7 +4,9 @@ Relational databases of reference Python repositories, built by static analysis 
 
 | Repository | Commit | Algorithms | Explorer |
 |---|---|---|---|
-| SpikeInterface | `e1edb1a` | 178 | [Open the algorithm explorer](spikeinterface-explorer.html) |
+| SpikeInterface | `e1edb1a` | 178 | [Open the Algorithm Atlas](spikeinterface-explorer.html) |
+
+New to the atlas? Start with the [Algorithm Atlas tutorial](atlas-tutorial.md).
 
 ## Tables
 

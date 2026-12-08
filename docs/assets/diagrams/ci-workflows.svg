@@ -1,0 +1,94 @@
+<svg class="npd" viewBox="0 0 844 436" role="img" aria-labelledby="cw-title cw-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:844px;height:auto;display:block;margin:1em auto">
+<title id="cw-title">The four GitHub workflows and which one blocks the merge</title>
+<desc id="cw-desc">A push to main or a pull request starts up to three workflows, each only when its files change. ci.yml, for Python files, runs lint and test in parallel; the ci-ok job passes only if both passed, and it is the one required check: merge allowed. bambu.yml, for compiler, RTL and golden files, installs Verilator and Bambu and runs the end-to-end tests. docs.yml, for documentation files, builds the site on every run and publishes it to GitHub Pages on main only. vitis.yml is started by hand and runs Vitis HLS tests on our own self-hosted machine; it is a placeholder, there is no machine yet. Bambu, docs and Vitis report their results on the pull request but do not block the merge.</desc>
+<style>
+.npd{--cld-f:#EEEDFE;--cld-s:#534AB7;--cld-t:#3C3489;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--gry-f:#F1EFE8;--gry-s:#5F5E5A;--gry-t:#2C2C2A;--cld-p:#7F77DD;--edge:#5F5E5A;--lbl:#444441;font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd{--cld-f:#3C3489;--cld-s:#AFA9EC;--cld-t:#EEEDFE;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--gry-f:#444441;--gry-s:#B4B2A9;--gry-t:#F1EFE8;--cld-p:#AFA9EC;--edge:#B4B2A9;--lbl:#D3D1C7}
+.npd .cld{fill:var(--cld-f);stroke:var(--cld-s);stroke-width:1}
+.npd .out{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
+.npd .outk{fill:var(--out-f);stroke:var(--out-s);stroke-width:2}
+.npd .gry{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1}
+.npd .gryd{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1;stroke-dasharray:5 4}
+.npd .tc{fill:var(--cld-t)}.npd .to{fill:var(--out-t)}.npd .tg{fill:var(--gry-t)}
+.npd text{font-size:14px;text-anchor:middle}
+.npd .b{font-size:15px;font-weight:600}
+.npd .pc{fill:none;stroke:var(--cld-p);stroke-dasharray:5 4}
+.npd .pg{fill:none;stroke:var(--gry-s);stroke-dasharray:5 4}
+.npd .ptc{fill:var(--cld-p);font-size:15px}.npd .ptg{fill:var(--gry-s);font-size:15px}
+.npd .f{fill:var(--lbl);font-size:12px}
+.npd .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd .ed{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:4 3}
+.npd .eg{fill:none;stroke:var(--out-s);stroke-width:2.5}
+.npd .ah{fill:var(--edge)}.npd .ahg{fill:var(--out-s)}
+.npd .lg{fill:var(--out-s);font-size:12px;font-weight:600}
+.npd .dim{opacity:.7}
+</style>
+<defs>
+<marker id="cw-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
+<marker id="cw-ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="ahg" d="M0 0L10 5L0 10z"/></marker>
+</defs>
+<!-- trigger -->
+<rect class="gry" x="8" y="16" width="644" height="44" rx="22"/>
+<text class="tg b" x="330" y="43">push to main or pull request</text>
+<line class="e" x1="146" y1="61" x2="146" y2="88" marker-end="url(#cw-ah)"/>
+<line class="e" x1="383" y1="61" x2="383" y2="88" marker-end="url(#cw-ah)"/>
+<line class="e" x1="567" y1="61" x2="567" y2="88" marker-end="url(#cw-ah)"/>
+<!-- ci.yml -->
+<rect class="pc" x="8" y="92" width="276" height="240" rx="10"/>
+<text class="ptc" x="146" y="116">ci.yml · CI</text>
+<text class="f" x="146" y="136">Python files: src, tests,</text>
+<text class="f" x="146" y="151">notebooks, pyproject, uv.lock</text>
+<rect class="cld" x="24" y="168" width="118" height="64" rx="6"/>
+<text class="tc b" x="83" y="194">lint</text><text class="tc" x="83" y="213">ruff · mypy</text>
+<rect class="cld" x="150" y="168" width="118" height="64" rx="6"/>
+<text class="tc b" x="209" y="188">test</text><text class="tc" x="209" y="207">pytest -m unit</text><text class="tc" x="209" y="224">3.11 + 3.13</text>
+<line class="e" x1="83" y1="233" x2="83" y2="254" marker-end="url(#cw-ah)"/>
+<line class="e" x1="209" y1="233" x2="209" y2="254" marker-end="url(#cw-ah)"/>
+<rect class="outk" x="56" y="258" width="180" height="52" rx="6"/>
+<text class="to b" x="146" y="280">ci-ok</text><text class="to" x="146" y="299">lint and test passed</text>
+<!-- bambu.yml -->
+<rect class="pc" x="298" y="92" width="170" height="240" rx="10"/>
+<text class="ptc" x="383" y="116">bambu.yml · Bambu</text>
+<text class="f" x="383" y="136">src/neuropyhls, rtl,</text>
+<text class="f" x="383" y="151">tests/bambu, tests/golden</text>
+<rect class="cld" x="308" y="168" width="150" height="52" rx="6"/>
+<text class="tc b" x="383" y="190">install</text><text class="tc" x="383" y="209">Verilator + Bambu</text>
+<line class="e" x1="383" y1="221" x2="383" y2="254" marker-end="url(#cw-ah)"/>
+<rect class="cld" x="308" y="258" width="150" height="52" rx="6"/>
+<text class="tc b" x="383" y="280">end-to-end tests</text><text class="tc" x="383" y="299">pytest -m bambu</text>
+<!-- docs.yml -->
+<rect class="pc" x="482" y="92" width="170" height="240" rx="10"/>
+<text class="ptc" x="567" y="116">docs.yml · Docs</text>
+<text class="f" x="567" y="136">docs, mkdocs.yml,</text>
+<text class="f" x="567" y="151">scripts, README</text>
+<rect class="cld" x="492" y="168" width="150" height="52" rx="6"/>
+<text class="tc b" x="567" y="190">build</text><text class="tc" x="567" y="209">the site, every run</text>
+<line class="e" x1="567" y1="221" x2="567" y2="254" marker-end="url(#cw-ah)"/>
+<rect class="cld" x="492" y="258" width="150" height="52" rx="6"/>
+<text class="tc b" x="567" y="280">publish</text><text class="tc" x="567" y="299">to Pages, main only</text>
+<!-- vitis.yml (placeholder) -->
+<g class="dim">
+<rect class="gryd" x="666" y="16" width="170" height="44" rx="22"/>
+<text class="tg b" x="751" y="43">started by hand</text>
+<line class="e" x1="751" y1="61" x2="751" y2="88" marker-end="url(#cw-ah)"/>
+<rect class="pg" x="666" y="92" width="170" height="240" rx="10"/>
+<text class="ptg" x="751" y="116">vitis.yml · Vitis</text>
+<text class="f" x="751" y="136">Actions tab, on our own</text>
+<text class="f" x="751" y="151">self-hosted machine</text>
+<rect class="gry" x="676" y="168" width="150" height="52" rx="6"/>
+<text class="tg b" x="751" y="190">Vitis HLS tests</text><text class="tg" x="751" y="209">licensed tool</text>
+<rect class="gryd" x="676" y="258" width="150" height="52" rx="6"/>
+<text class="tg b" x="751" y="280">placeholder</text><text class="tg" x="751" y="299">no machine yet</text>
+</g>
+<!-- outcomes -->
+<line class="eg" x1="146" y1="311" x2="146" y2="362" marker-end="url(#cw-ahg)"/>
+<text class="lg" x="156" y="350" style="text-anchor:start">required check</text>
+<rect class="outk" x="46" y="368" width="200" height="52" rx="26"/>
+<text class="to b" x="146" y="390">merge allowed</text><text class="to" x="146" y="409">PR can be merged</text>
+<line class="ed" x1="383" y1="311" x2="383" y2="364" marker-end="url(#cw-ah)"/>
+<text class="f" x="391" y="350" style="text-anchor:start">required later</text>
+<line class="ed" x1="567" y1="311" x2="567" y2="364" marker-end="url(#cw-ah)"/>
+<line class="ed dim" x1="751" y1="311" x2="751" y2="364" marker-end="url(#cw-ah)"/>
+<rect class="gryd" x="298" y="368" width="538" height="52" rx="26"/>
+<text class="tg b" x="567" y="390">report only</text><text class="tg" x="567" y="409">results show on the PR but do not block the merge</text>
+</svg>
