@@ -24,6 +24,9 @@ theme:
       scheme: slate
       toggle: { icon: material/brightness-4, name: Switch to light mode }
 
+extra_javascript:
+  - javascripts/mermaid-style.js
+
 markdown_extensions:
   - admonition
   - attr_list
@@ -32,13 +35,22 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.highlight
   - pymdownx.inlinehilite
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.snippets: { base_path: ["."], check_paths: true }
 
 nav:
   - Home: index.md
   - Getting started: getting-started.md
   - Pipeline: pipeline.md
+  - How we work:
+      - development/index.md
+      - Repository layout: development/repository.md
+      - Development flow and CI: development/workflow.md
+      - Tools: development/tools.md
   - Kernels:
       - kernels/index.md
       - Bandpass + threshold: kernels/bandpass-threshold.md
@@ -47,6 +59,7 @@ nav:
       - Summary: results/summary.md
   - Research:
       - Code databases: code-db/index.md
+      - Algorithm Atlas tutorial: code-db/atlas-tutorial.md
       - Literature database: lit-db/index.md
   - Reference:
       - CLI: reference/cli.md
