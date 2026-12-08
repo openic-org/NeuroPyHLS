@@ -1,27 +1,27 @@
-<svg class="npd" viewBox="0 0 844 436" role="img" aria-labelledby="cw-title cw-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:844px;height:auto;display:block;margin:1em auto">
+<svg class="npd-cw" viewBox="0 0 844 436" role="img" aria-labelledby="cw-title cw-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:844px;height:auto;display:block;margin:1em auto">
 <title id="cw-title">The four GitHub workflows and which one blocks the merge</title>
 <desc id="cw-desc">A push to main or a pull request starts up to three workflows, each only when its files change. ci.yml, for Python files, runs lint and test in parallel; the ci-ok job passes only if both passed, and it is the one required check: merge allowed. bambu.yml, for compiler, RTL and golden files, installs Verilator and Bambu and runs the end-to-end tests. docs.yml, for documentation files, builds the site on every run and publishes it to GitHub Pages on main only. vitis.yml is started by hand and runs Vitis HLS tests on our own self-hosted machine; it is a placeholder, there is no machine yet. Bambu, docs and Vitis report their results on the pull request but do not block the merge.</desc>
 <style>
-.npd{--cld-f:#EEEDFE;--cld-s:#534AB7;--cld-t:#3C3489;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--gry-f:#F1EFE8;--gry-s:#5F5E5A;--gry-t:#2C2C2A;--cld-p:#7F77DD;--edge:#5F5E5A;--lbl:#444441;font-family:var(--md-text-font-family,inherit)}
-[data-md-color-scheme="slate"] .npd{--cld-f:#3C3489;--cld-s:#AFA9EC;--cld-t:#EEEDFE;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--gry-f:#444441;--gry-s:#B4B2A9;--gry-t:#F1EFE8;--cld-p:#AFA9EC;--edge:#B4B2A9;--lbl:#D3D1C7}
-.npd .cld{fill:var(--cld-f);stroke:var(--cld-s);stroke-width:1}
-.npd .out{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
-.npd .outk{fill:var(--out-f);stroke:var(--out-s);stroke-width:2}
-.npd .gry{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1}
-.npd .gryd{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1;stroke-dasharray:5 4}
-.npd .tc{fill:var(--cld-t)}.npd .to{fill:var(--out-t)}.npd .tg{fill:var(--gry-t)}
-.npd text{font-size:14px;text-anchor:middle}
-.npd .b{font-size:15px;font-weight:600}
-.npd .pc{fill:none;stroke:var(--cld-p);stroke-dasharray:5 4}
-.npd .pg{fill:none;stroke:var(--gry-s);stroke-dasharray:5 4}
-.npd .ptc{fill:var(--cld-p);font-size:15px}.npd .ptg{fill:var(--gry-s);font-size:15px}
-.npd .f{fill:var(--lbl);font-size:12px}
-.npd .e{fill:none;stroke:var(--edge);stroke-width:1.5}
-.npd .ed{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:4 3}
-.npd .eg{fill:none;stroke:var(--out-s);stroke-width:2.5}
-.npd .ah{fill:var(--edge)}.npd .ahg{fill:var(--out-s)}
-.npd .lg{fill:var(--out-s);font-size:12px;font-weight:600}
-.npd .dim{opacity:.7}
+.npd-cw{--cld-f:#EEEDFE;--cld-s:#534AB7;--cld-t:#3C3489;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--gry-f:#F1EFE8;--gry-s:#5F5E5A;--gry-t:#2C2C2A;--cld-p:#7F77DD;--edge:#5F5E5A;--lbl:#444441;font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd-cw{--cld-f:#3C3489;--cld-s:#AFA9EC;--cld-t:#EEEDFE;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--gry-f:#444441;--gry-s:#B4B2A9;--gry-t:#F1EFE8;--cld-p:#AFA9EC;--edge:#B4B2A9;--lbl:#D3D1C7}
+.npd-cw .cld{fill:var(--cld-f);stroke:var(--cld-s);stroke-width:1}
+.npd-cw .out{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
+.npd-cw .outk{fill:var(--out-f);stroke:var(--out-s);stroke-width:2}
+.npd-cw .gry{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1}
+.npd-cw .gryd{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1;stroke-dasharray:5 4}
+.npd-cw .tc{fill:var(--cld-t)}.npd-cw .to{fill:var(--out-t)}.npd-cw .tg{fill:var(--gry-t)}
+.npd-cw text{font-size:14px;text-anchor:middle}
+.npd-cw .b{font-size:15px;font-weight:600}
+.npd-cw .pc{fill:none;stroke:var(--cld-p);stroke-dasharray:5 4}
+.npd-cw .pg{fill:none;stroke:var(--gry-s);stroke-dasharray:5 4}
+.npd-cw .ptc{fill:var(--cld-p);font-size:15px}.npd-cw .ptg{fill:var(--gry-s);font-size:15px}
+.npd-cw .f{fill:var(--lbl);font-size:12px}
+.npd-cw .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd-cw .ed{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:4 3}
+.npd-cw .eg{fill:none;stroke:var(--out-s);stroke-width:2.5}
+.npd-cw .ah{fill:var(--edge)}.npd-cw .ahg{fill:var(--out-s)}
+.npd-cw .lg{fill:var(--out-s);font-size:12px;font-weight:600}
+.npd-cw .dim{opacity:.7}
 </style>
 <defs>
 <marker id="cw-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>

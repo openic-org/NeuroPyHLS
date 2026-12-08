@@ -1,20 +1,20 @@
-<svg class="npd" viewBox="0 0 762 296" role="img" aria-labelledby="cd-title cd-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:762px;height:auto;display:block;margin:1em auto">
+<svg class="npd-cd" viewBox="0 0 762 296" role="img" aria-labelledby="cd-title cd-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:762px;height:auto;display:block;margin:1em auto">
 <title id="cd-title">Call depth in the Algorithm Atlas</title>
 <desc id="cd-desc">Four levels of calls, with bandpass_filter as the example. Depth 0 is the algorithm's own code, bandpass_filter. Depth 1, one call away, is the functions it calls: scipy.signal.iirfilter, which designs the filter. Depth 2, two calls away: sosfilt, which actually filters the signal, in the shared FilterRecording code. Depth 3: shared infrastructure such as checks and logging. The depth buttons are cumulative: own code shows depth 0; up to 1 call shows depths 0 and 1; up to 2 calls shows 0 to 2; up to 3 calls shows 0 to 3.</desc>
 <style>
-.npd{--d0:#2f4fcf;--d1:#6c84e0;--d2:#a3b2ec;--d3:#ccd4f3;--d0t:#fff;--d1t:#fff;--d2t:#1a1f3d;--d3t:#1a1f3d;--txt:#2C2C2A;--mut:#5F5E5A;--edge:#5F5E5A;--bg:var(--md-default-bg-color,#fff);font-family:var(--md-text-font-family,inherit)}
-[data-md-color-scheme="slate"] .npd{--d0:#8ea2ff;--d1:#6a7cc8;--d2:#4a5893;--d3:#353f69;--d0t:#14183a;--d1t:#fff;--d2t:#fff;--d3t:#fff;--txt:#F1EFE8;--mut:#B4B2A9;--edge:#B4B2A9}
-.npd text{font-size:14px;text-anchor:middle;fill:var(--txt)}
-.npd .bx{fill:var(--bg);stroke-width:2}
-.npd .b{font-size:15px;font-weight:600}
-.npd .m{fill:var(--mut);font-size:13px}
-.npd .code{font-family:var(--md-code-font-family,monospace);font-size:13px;font-weight:600}
-.npd .dv{stroke:var(--mut);stroke-width:.75;stroke-dasharray:3 3}
-.npd .bt{font-size:13px;font-weight:700}
-.npd .lbl{font-size:13px;font-weight:600;text-anchor:end}
-.npd .cap{fill:var(--mut);font-size:13px;text-anchor:start}
-.npd .e{fill:none;stroke:var(--edge);stroke-width:1.5}
-.npd .ah{fill:var(--edge)}
+.npd-cd{--d0:#2f4fcf;--d1:#6c84e0;--d2:#a3b2ec;--d3:#ccd4f3;--d0t:#fff;--d1t:#fff;--d2t:#1a1f3d;--d3t:#1a1f3d;--txt:#2C2C2A;--mut:#5F5E5A;--edge:#5F5E5A;--bg:var(--md-default-bg-color,#fff);font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd-cd{--d0:#8ea2ff;--d1:#6a7cc8;--d2:#4a5893;--d3:#353f69;--d0t:#14183a;--d1t:#fff;--d2t:#fff;--d3t:#fff;--txt:#F1EFE8;--mut:#B4B2A9;--edge:#B4B2A9}
+.npd-cd text{font-size:14px;text-anchor:middle;fill:var(--txt)}
+.npd-cd .bx{fill:var(--bg);stroke-width:2}
+.npd-cd .b{font-size:15px;font-weight:600}
+.npd-cd .m{fill:var(--mut);font-size:13px}
+.npd-cd .code{font-family:var(--md-code-font-family,monospace);font-size:13px;font-weight:600}
+.npd-cd .dv{stroke:var(--mut);stroke-width:.75;stroke-dasharray:3 3}
+.npd-cd .bt{font-size:13px;font-weight:700}
+.npd-cd .lbl{font-size:13px;font-weight:600;text-anchor:end}
+.npd-cd .cap{fill:var(--mut);font-size:13px;text-anchor:start}
+.npd-cd .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd-cd .ah{fill:var(--edge)}
 </style>
 <defs>
 <marker id="cd-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>

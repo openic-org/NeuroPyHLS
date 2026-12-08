@@ -1,23 +1,23 @@
-<svg class="npd" viewBox="0 0 886 460" role="img" aria-labelledby="bp-title bp-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:886px;height:auto;display:block;margin:1em auto">
+<svg class="npd-bp" viewBox="0 0 886 460" role="img" aria-labelledby="bp-title bp-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:886px;height:auto;display:block;margin:1em auto">
 <title id="bp-title">The big picture: your computer, GitHub and the docs site</title>
 <desc id="bp-desc">On your computer, VS Code, the Python environment and the EDA tools all work on the working copy. git push sends commits from the working copy to the GitHub repository and git pull brings them back. On GitHub, the repository feeds a pull request, the pull request runs GitHub Actions checks, and green checks plus a merge update the repository, closing the loop. After a merge, the docs workflow publishes the documentation site.</desc>
 <style>
-.npd{--loc-f:#E6F1FB;--loc-s:#185FA5;--loc-t:#0C447C;--cld-f:#EEEDFE;--cld-s:#534AB7;--cld-t:#3C3489;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--loc-p:#378ADD;--cld-p:#7F77DD;--edge:#5F5E5A;--lbl:#444441;font-family:var(--md-text-font-family,inherit)}
-[data-md-color-scheme="slate"] .npd{--loc-f:#0C447C;--loc-s:#85B7EB;--loc-t:#E6F1FB;--cld-f:#3C3489;--cld-s:#AFA9EC;--cld-t:#EEEDFE;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--loc-p:#85B7EB;--cld-p:#AFA9EC;--edge:#B4B2A9;--lbl:#D3D1C7}
-.npd .loc{fill:var(--loc-f);stroke:var(--loc-s);stroke-width:1}
-.npd .cld{fill:var(--cld-f);stroke:var(--cld-s);stroke-width:1}
-.npd .out{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
-.npd .tl{fill:var(--loc-t)}.npd .tc{fill:var(--cld-t)}.npd .to{fill:var(--out-t)}
-.npd text{font-size:14px;text-anchor:middle}
-.npd .b{font-size:15px;font-weight:600}
-.npd .pl{fill:none;stroke:var(--loc-p);stroke-dasharray:5 4}
-.npd .pc{fill:none;stroke:var(--cld-p);stroke-dasharray:5 4}
-.npd .ptl{fill:var(--loc-p);font-size:15px}.npd .ptc{fill:var(--cld-p);font-size:15px}
-.npd .e{fill:none;stroke:var(--edge);stroke-width:1.5}
-.npd .ek{fill:none;stroke:var(--edge);stroke-width:2.5}
-.npd .ed{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:5 4}
-.npd .ah{fill:var(--edge)}
-.npd .lb{fill:var(--lbl)}
+.npd-bp{--loc-f:#E6F1FB;--loc-s:#185FA5;--loc-t:#0C447C;--cld-f:#EEEDFE;--cld-s:#534AB7;--cld-t:#3C3489;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--loc-p:#378ADD;--cld-p:#7F77DD;--edge:#5F5E5A;--lbl:#444441;font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd-bp{--loc-f:#0C447C;--loc-s:#85B7EB;--loc-t:#E6F1FB;--cld-f:#3C3489;--cld-s:#AFA9EC;--cld-t:#EEEDFE;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--loc-p:#85B7EB;--cld-p:#AFA9EC;--edge:#B4B2A9;--lbl:#D3D1C7}
+.npd-bp .loc{fill:var(--loc-f);stroke:var(--loc-s);stroke-width:1}
+.npd-bp .cld{fill:var(--cld-f);stroke:var(--cld-s);stroke-width:1}
+.npd-bp .out{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
+.npd-bp .tl{fill:var(--loc-t)}.npd-bp .tc{fill:var(--cld-t)}.npd-bp .to{fill:var(--out-t)}
+.npd-bp text{font-size:14px;text-anchor:middle}
+.npd-bp .b{font-size:15px;font-weight:600}
+.npd-bp .pl{fill:none;stroke:var(--loc-p);stroke-dasharray:5 4}
+.npd-bp .pc{fill:none;stroke:var(--cld-p);stroke-dasharray:5 4}
+.npd-bp .ptl{fill:var(--loc-p);font-size:15px}.npd-bp .ptc{fill:var(--cld-p);font-size:15px}
+.npd-bp .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd-bp .ek{fill:none;stroke:var(--edge);stroke-width:2.5}
+.npd-bp .ed{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:5 4}
+.npd-bp .ah{fill:var(--edge)}
+.npd-bp .lb{fill:var(--lbl)}
 </style>
 <defs>
 <marker id="bp-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
