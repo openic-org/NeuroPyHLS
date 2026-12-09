@@ -24,6 +24,7 @@ jobs:
         with:
           filters: |
             python:
+              - '**/*.py'
               - 'src/**'
               - 'tests/**'
               - 'notebooks/**'
@@ -61,6 +62,21 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: uv sync --locked
       - run: uv run pytest -m unit
+      # Notebooks are linted above but only running them catches missing dependencies.
+      # Recordings they load are cached; the key changes when examples/datasets.toml does.
+      - uses: actions/cache@v6
+        with:
+          path: data
+          key: data-${{ hashFiles('examples/datasets.toml') }}
+      - name: Run notebooks
+        env:
+          MPLBACKEND: Agg
+        run: |
+          for nb in notebooks/*.py; do
+            echo "::group::$nb"
+            uv run python "$nb"
+            echo "::endgroup::"
+          done
 
   # Single required check for branch protection: passes when every job that ran passed.
   ci-ok:

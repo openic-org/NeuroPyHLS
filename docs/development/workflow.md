@@ -100,7 +100,7 @@ Four workflows live in `.github/workflows/`. The first three start only when the
 
 | Workflow | Runs when | Does | Blocks the merge? |
 |---|---|---|---|
-| `ci.yml` | Python files change | Lint, type check, unit tests on two Python versions | Yes, through `ci-ok` |
+| `ci.yml` | Any `.py` file, notebooks or project files change | Lint, type check, unit tests and a run of every notebook, on two Python versions | Yes, through `ci-ok` |
 | `bambu.yml` | Compiler, RTL or golden files change | Installs Bambu and Verilator, runs the end-to-end tests | Not yet |
 | `docs.yml` | Docs change | Builds the site on PRs; builds and publishes it on `main` | No |
 | `vitis.yml` | Started by hand from the Actions tab | Vitis HLS tests on our own licensed machine (placeholder, no machine yet) | No |
@@ -119,6 +119,7 @@ So yes: **the tools that are not in GitHub's image are installed every time**. T
 
 - **The image already holds a lot:** git, compilers, several Python versions and the usual Linux tools come preinstalled.
 - **A cache for Python packages:** `setup-uv` saves uv's download cache to GitHub's cache storage and restores it in the next run, keyed on the contents of `uv.lock`. When `uv.lock` doesn't change, `uv sync` takes a few seconds.
+- **A cache for recordings:** the `test` jobs run every notebook, and `01_quiroga_explore.py` loads the Quiroga recordings. `actions/cache` keeps `data/` between runs, keyed on `examples/datasets.toml`, so the download happens only when that file changes.
 - **Jobs run in parallel,** each on its own VM.
 
 What it costs today, from recent runs:
