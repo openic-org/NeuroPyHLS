@@ -1,0 +1,79 @@
+<svg class="npd-al" viewBox="0 0 792 522" role="img" aria-labelledby="al-title al-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:792px;height:auto;display:block;margin:1em auto">
+<title id="al-title">Layout of the Algorithm Atlas page</title>
+<desc id="al-desc">A wireframe of the atlas with four numbered regions. 1, the header: title, totals and SpikeInterface commit, and the view switch with two tabs, By algorithm and By library, API or primitive. 2, on the left, the list: a search box and items grouped by type; by_channel is selected. Clicking an item fills 3, the details panel on the right: a summary card with name, type, entry point and own code; 4, the call-depth control, with the choices own code, up to 1, 2 or 3 calls; the counts of functions, libraries, API symbols and primitives; and the sections for related algorithms, libraries, API symbols, Python primitives and internal functions.</desc>
+<style>
+.npd-al{--loc-f:#E6F1FB;--loc-s:#185FA5;--loc-t:#0C447C;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--gry-f:#F1EFE8;--gry-s:#5F5E5A;--gry-t:#2C2C2A;--edge:#5F5E5A;--mut:#5F5E5A;--bg:var(--md-default-bg-color,#fff);font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd-al{--loc-f:#0C447C;--loc-s:#85B7EB;--loc-t:#E6F1FB;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--gry-f:#444441;--gry-s:#B4B2A9;--gry-t:#F1EFE8;--edge:#B4B2A9;--mut:#B4B2A9}
+.npd-al text{font-size:14px;text-anchor:start}
+.npd-al .frame{fill:var(--bg);stroke:var(--gry-s);stroke-width:1.5}
+.npd-al .hd{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1}
+.npd-al .ls{fill:var(--loc-f);stroke:var(--loc-s);stroke-width:1}
+.npd-al .dt{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
+.npd-al .card{fill:var(--bg);stroke:var(--out-s);stroke-width:1}
+.npd-al .inp{fill:var(--bg);stroke:var(--loc-s);stroke-width:1}
+.npd-al .sel{fill:var(--bg);stroke:var(--loc-s);stroke-width:1.5}
+.npd-al .ton{fill:var(--gry-s)}.npd-al .toff{fill:var(--bg);stroke:var(--gry-s);stroke-width:1}
+.npd-al .son{fill:var(--out-s)}.npd-al .soff{fill:var(--bg);stroke:var(--out-s);stroke-width:1}
+.npd-al .tg{fill:var(--gry-t)}.npd-al .tl{fill:var(--loc-t)}.npd-al .to{fill:var(--out-t)}
+.npd-al .mut{fill:var(--mut);font-size:13px}
+.npd-al .on{fill:var(--bg);font-weight:600}
+.npd-al .c{text-anchor:middle}
+.npd-al .ttl{font-size:17px;font-weight:700}
+.npd-al .b{font-size:15px;font-weight:600}
+.npd-al .cap{font-size:12px;font-weight:700;letter-spacing:.04em}
+.npd-al .s{font-size:13px}
+.npd-al .bg{fill:var(--gry-s)}.npd-al .bl{fill:var(--loc-s)}.npd-al .bo{fill:var(--out-s)}
+.npd-al .bt{fill:var(--bg);font-size:13px;font-weight:700;text-anchor:middle}
+.npd-al .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd-al .ah{fill:var(--edge)}
+</style>
+<defs>
+<marker id="al-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
+</defs>
+<rect class="frame" x="8" y="8" width="776" height="506" rx="10"/>
+<!-- 1 header -->
+<rect class="hd" x="28" y="28" width="736" height="80" rx="6"/>
+<text class="tg ttl" x="48" y="61">SpikeInterface Algorithm Atlas</text>
+<text class="mut" x="48" y="83">totals · SpikeInterface commit</text>
+<rect class="ton" x="444" y="52" width="110" height="32" rx="4"/>
+<text class="on s c" x="499" y="73">By algorithm</text>
+<rect class="toff" x="554" y="52" width="190" height="32" rx="4"/>
+<text class="tg s c" x="649" y="73">By library, API or primitive</text>
+<circle class="bg" cx="444" cy="52" r="12"/><text class="bt" x="444" y="57">1</text>
+<!-- 2 list -->
+<rect class="ls" x="28" y="128" width="222" height="366" rx="6"/>
+<rect class="inp" x="48" y="148" width="182" height="30" rx="4"/>
+<text class="mut" x="60" y="168">Search algorithms</text>
+<text class="tl cap" x="50" y="206">PEAK DETECTION</text>
+<rect class="sel" x="42" y="214" width="194" height="26" rx="3"/>
+<text class="tl" x="52" y="232" style="font-weight:600">by_channel</text>
+<text class="tl" x="52" y="260">locally_exclusive</text>
+<text class="tl" x="52" y="286">matched_filtering</text>
+<text class="tl cap" x="50" y="320">PREPROCESSING</text>
+<text class="tl" x="52" y="344">bandpass_filter</text>
+<text class="tl" x="52" y="370">common_reference</text>
+<text class="tl" x="52" y="396">whiten</text>
+<text class="tl" x="52" y="424">…</text>
+<circle class="bl" cx="28" cy="128" r="12"/><text class="bt" x="28" y="133">2</text>
+<!-- 3 details -->
+<rect class="dt" x="270" y="128" width="494" height="366" rx="6"/>
+<rect class="card" x="290" y="148" width="454" height="56" rx="5"/>
+<text class="to b" x="304" y="172">by_channel</text>
+<text class="mut" x="304" y="193">type · entry point · own code</text>
+<rect class="card" x="290" y="224" width="454" height="74" rx="5"/>
+<text class="to b" x="304" y="247">Call depth</text>
+<rect class="soff" x="304" y="258" width="90" height="28" rx="3"/><text class="to s c" x="349" y="277">own code</text>
+<rect class="son" x="394" y="258" width="80" height="28"/><text class="on s c" x="434" y="277">≤ 1 call</text>
+<rect class="soff" x="474" y="258" width="84" height="28"/><text class="to s c" x="516" y="277">≤ 2 calls</text>
+<rect class="soff" x="558" y="258" width="84" height="28" rx="3"/><text class="to s c" x="600" y="277">≤ 3 calls</text>
+<rect class="card" x="290" y="318" width="454" height="40" rx="5"/>
+<text class="to" x="304" y="343">Counts: functions · libraries · API symbols · primitives</text>
+<rect class="card" x="290" y="378" width="454" height="96" rx="5"/>
+<text class="to" x="304" y="403">Related algorithms</text>
+<text class="to" x="304" y="430">Libraries · API symbols · Python primitives</text>
+<text class="to" x="304" y="457">Internal functions, sortable table</text>
+<circle class="bo" cx="270" cy="128" r="12"/><text class="bt" x="270" y="133">3</text>
+<circle class="bo" cx="290" cy="224" r="12"/><text class="bt" x="290" y="229">4</text>
+<!-- selected row to summary card -->
+<path class="e" d="M237 227C266 227 258 176 286 176" marker-end="url(#al-ah)"/>
+</svg>

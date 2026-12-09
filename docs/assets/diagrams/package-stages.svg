@@ -1,0 +1,77 @@
+<svg class="npd-ps" viewBox="0 0 886 742" role="img" aria-labelledby="pk-title pk-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:886px;height:auto;display:block;margin:1em auto">
+<title id="pk-title">Inside the package: the compiler stages</title>
+<desc id="pk-desc">Both flows share the front half: a Python kernel is parsed by frontend, turned into the IR dataflow graph, and processed by passes for profiling and fixed point. Then backends picks a flow: the direct flow, the project's main goal and drawn as the heavy main path, goes from IR straight to Verilog; the baseline flow goes from IR to HLS C++ and then to Verilog through Bambu or Vitis. Both flows meet again at verify, which compares the results with golden vectors. The data module loads recordings, the second input next to the kernel: they are the input signal of the kernel and the test inputs of verify.</desc>
+<style>
+.npd-ps{--loc-f:#E6F1FB;--loc-s:#185FA5;--loc-t:#0C447C;--cld-f:#EEEDFE;--cld-s:#534AB7;--cld-t:#3C3489;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--gry-f:#F1EFE8;--gry-s:#5F5E5A;--gry-t:#2C2C2A;--dir-f:#FAECE7;--dir-s:#993C1D;--dir-t:#712B13;--loc-p:#378ADD;--edge:#5F5E5A;--lbl:#444441;font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd-ps{--loc-f:#0C447C;--loc-s:#85B7EB;--loc-t:#E6F1FB;--cld-f:#3C3489;--cld-s:#AFA9EC;--cld-t:#EEEDFE;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--gry-f:#444441;--gry-s:#B4B2A9;--gry-t:#F1EFE8;--dir-f:#712B13;--dir-s:#F0997B;--dir-t:#FAECE7;--loc-p:#85B7EB;--edge:#B4B2A9;--lbl:#D3D1C7}
+.npd-ps .loc{fill:var(--loc-f);stroke:var(--loc-s);stroke-width:1}
+.npd-ps .cld{fill:var(--cld-f);stroke:var(--cld-s);stroke-width:1}
+.npd-ps .out{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
+.npd-ps .gry{fill:var(--gry-f);stroke:var(--gry-s);stroke-width:1}
+.npd-ps .dir{fill:var(--dir-f);stroke:var(--dir-s);stroke-width:1}
+.npd-ps .tl{fill:var(--loc-t)}.npd-ps .tc{fill:var(--cld-t)}.npd-ps .to{fill:var(--out-t)}.npd-ps .tg{fill:var(--gry-t)}.npd-ps .td{fill:var(--dir-t)}
+.npd-ps text{font-size:14px;text-anchor:middle}
+.npd-ps .b{font-size:15px;font-weight:600}
+.npd-ps .pl{fill:none;stroke:var(--loc-p);stroke-dasharray:5 4}
+.npd-ps .ptl{fill:var(--loc-p);font-size:15px}
+.npd-ps .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd-ps .ed{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:5 4}
+.npd-ps .ah{fill:var(--edge)}
+.npd-ps .em{fill:none;stroke:var(--dir-s);stroke-width:3}
+.npd-ps .ahm{fill:var(--dir-s)}
+.npd-ps .dirk{fill:var(--dir-f);stroke:var(--dir-s);stroke-width:2}
+.npd-ps .tag{fill:var(--dir-s)}
+.npd-ps .tagt{fill:var(--dir-f);font-size:11px;font-weight:700;letter-spacing:.08em}
+.npd-ps .lbm{fill:var(--dir-t);font-weight:600}
+.npd-ps .lb{fill:var(--lbl)}
+</style>
+<defs>
+<marker id="pk-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
+<marker id="pk-ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="ahm" d="M0 0L10 5L0 10z"/></marker>
+</defs>
+<!-- inputs: data -->
+<rect class="loc" x="24" y="62" width="174" height="52" rx="6"/>
+<text class="tl b" x="111" y="84">data/</text><text class="tl" x="111" y="103">load recordings</text>
+<line class="ed" x1="199" y1="88" x2="343" y2="88" marker-end="url(#pk-ah)"/>
+<text class="lb" x="271" y="79">input signal</text>
+<path class="ed" d="M111 115V696Q111 706 121 706H334" marker-end="url(#pk-ah)"/>
+<text class="lb" x="228" y="697">test inputs</text>
+<!-- shared front half -->
+<rect class="pl" x="323" y="20" width="240" height="370" rx="10"/>
+<text class="ptl" x="443" y="46">Shared front half: Python → IR</text>
+<rect class="gry" x="347" y="62" width="192" height="52" rx="26"/>
+<text class="tg b" x="443" y="84">Python kernel</text><text class="tg" x="443" y="103">your algorithm, .py</text>
+<rect class="loc" x="347" y="146" width="192" height="52" rx="6"/>
+<text class="tl b" x="443" y="168">frontend/</text><text class="tl" x="443" y="187">parse the Python</text>
+<rect class="loc" x="347" y="230" width="192" height="52" rx="6"/>
+<text class="tl b" x="443" y="252">ir/</text><text class="tl" x="443" y="271">dataflow graph</text>
+<rect class="loc" x="347" y="314" width="192" height="52" rx="6"/>
+<text class="tl b" x="443" y="336">passes/</text><text class="tl" x="443" y="355">profile · fixed point</text>
+<line class="em" x1="443" y1="115" x2="443" y2="142" marker-end="url(#pk-ahm)"/>
+<line class="em" x1="443" y1="199" x2="443" y2="226" marker-end="url(#pk-ahm)"/>
+<line class="em" x1="443" y1="283" x2="443" y2="310" marker-end="url(#pk-ahm)"/>
+<g transform="translate(0 30)">
+<!-- split -->
+<line class="em" x1="443" y1="337" x2="443" y2="391" marker-end="url(#pk-ahm)"/>
+<rect class="gry" x="363" y="396" width="160" height="52" rx="6"/>
+<text class="tg b" x="443" y="418">backends/</text><text class="tg" x="443" y="437">pick a flow</text>
+<!-- main goal: direct flow on the axis -->
+<line class="em" x1="443" y1="449" x2="443" y2="496" marker-end="url(#pk-ahm)"/>
+<text class="lbm" x="433" y="478" style="text-anchor:end">direct flow</text>
+<rect class="dirk" x="328" y="510" width="230" height="76" rx="6"/>
+<rect class="tag" x="393" y="500" width="100" height="20" rx="10"/>
+<text class="tagt" x="443" y="514">MAIN GOAL</text>
+<text class="td b" x="443" y="541">direct/</text><text class="td" x="443" y="560">IR → Verilog</text><text class="td" x="443" y="578">no C++ step</text>
+<line class="em" x1="443" y1="587" x2="443" y2="645" marker-end="url(#pk-ahm)"/>
+<!-- baseline: side branch -->
+<path class="e" d="M524 422H725Q735 422 735 432V510" marker-end="url(#pk-ah)"/>
+<text class="lb" x="629" y="412">baseline flow</text>
+<rect class="cld" x="630" y="514" width="210" height="68" rx="6"/>
+<text class="tc b" x="735" y="536">bambu/ · vitis/</text><text class="tc" x="735" y="555">IR → HLS C++ → Verilog</text><text class="tc" x="735" y="573">the baseline to beat</text>
+<path class="e" d="M735 583V666Q735 676 725 676H552" marker-end="url(#pk-ah)"/>
+<text class="lb" x="745" y="630" style="text-anchor:start">compare</text>
+<!-- join -->
+<rect class="out" x="338" y="650" width="210" height="52" rx="6"/>
+<text class="to b" x="443" y="672">verify/</text><text class="to" x="443" y="691">compare with golden vectors</text>
+</g>
+</svg>

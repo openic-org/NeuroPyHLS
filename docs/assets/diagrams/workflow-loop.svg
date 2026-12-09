@@ -1,0 +1,72 @@
+<svg class="npd-wl" viewBox="0 0 640 650" role="img" aria-labelledby="wl-title wl-desc" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;height:auto;display:block;margin:1em auto">
+<title id="wl-title">The development loop, from issue to merge</title>
+<desc id="wl-desc">Six steps that move between GitHub and your laptop. On GitHub: 1, an issue says what and why. On your laptop: 2, a branch from main; 3, small commits, checked locally. git push takes the work back to GitHub: 4, a pull request to main; 5, the CI checks run automatically. If they are red, you fix the problem on your laptop and push again, back to step 3. If they are green, 6, the pull request is merged after review. The outcome, still on GitHub, is an updated main branch and a rebuilt documentation site.</desc>
+<style>
+.npd-wl{--loc-f:#E6F1FB;--loc-s:#185FA5;--loc-t:#0C447C;--cld-f:#EEEDFE;--cld-s:#534AB7;--cld-t:#3C3489;--out-f:#E1F5EE;--out-s:#0F6E56;--out-t:#085041;--loc-p:#378ADD;--cld-p:#7F77DD;--edge:#5F5E5A;--lbl:#444441;--red:#A32D2D;font-family:var(--md-text-font-family,inherit)}
+[data-md-color-scheme="slate"] .npd-wl{--loc-f:#0C447C;--loc-s:#85B7EB;--loc-t:#E6F1FB;--cld-f:#3C3489;--cld-s:#AFA9EC;--cld-t:#EEEDFE;--out-f:#085041;--out-s:#5DCAA5;--out-t:#E1F5EE;--loc-p:#85B7EB;--cld-p:#AFA9EC;--edge:#B4B2A9;--lbl:#D3D1C7;--red:#F09595}
+.npd-wl .loc{fill:var(--loc-f);stroke:var(--loc-s);stroke-width:1}
+.npd-wl .cld{fill:var(--cld-f);stroke:var(--cld-s);stroke-width:1}
+.npd-wl .out{fill:var(--out-f);stroke:var(--out-s);stroke-width:1}
+.npd-wl .tl{fill:var(--loc-t)}.npd-wl .tc{fill:var(--cld-t)}.npd-wl .to{fill:var(--out-t)}
+.npd-wl .nl{fill:var(--loc-s)}.npd-wl .nc{fill:var(--cld-s)}.npd-wl .no{fill:var(--out-s)}
+.npd-wl .nt{fill:var(--loc-f);font-size:12px;font-weight:700}.npd-wl .ntc{fill:var(--cld-f);font-size:12px;font-weight:700}.npd-wl .nto{fill:var(--out-f);font-size:12px;font-weight:700}
+.npd-wl text{font-size:14px;text-anchor:middle}
+.npd-wl .b{font-size:15px;font-weight:600}
+.npd-wl .pl{fill:none;stroke:var(--loc-p);stroke-dasharray:5 4}
+.npd-wl .pc{fill:none;stroke:var(--cld-p);stroke-dasharray:5 4}
+.npd-wl .ptl{fill:var(--loc-p);font-size:15px}.npd-wl .ptc{fill:var(--cld-p);font-size:15px}
+.npd-wl .e{fill:none;stroke:var(--edge);stroke-width:1.5}
+.npd-wl .ek{fill:none;stroke:var(--edge);stroke-width:2.5}
+.npd-wl .eg{fill:none;stroke:var(--out-s);stroke-width:2.5}
+.npd-wl .er{fill:none;stroke:var(--red);stroke-width:2}
+.npd-wl .ah{fill:var(--edge)}.npd-wl .ahg{fill:var(--out-s)}.npd-wl .ahr{fill:var(--red)}
+.npd-wl .lb{fill:var(--lbl)}
+.npd-wl .lg{fill:var(--out-s);font-size:13px;font-weight:600}
+.npd-wl .lr{fill:var(--red);font-weight:600}
+</style>
+<defs>
+<marker id="wl-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
+<marker id="wl-ahk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
+<marker id="wl-ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="ahg" d="M0 0L10 5L0 10z"/></marker>
+<marker id="wl-ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="ahr" d="M0 0L10 5L0 10z"/></marker>
+</defs>
+<!-- columns -->
+<rect class="pc" x="8" y="20" width="300" height="622" rx="10"/>
+<text class="ptc" x="158" y="44">On GitHub</text>
+<rect class="pl" x="332" y="20" width="300" height="622" rx="10"/>
+<text class="ptl" x="482" y="44">On your laptop</text>
+<!-- edges -->
+<path class="e" d="M239 88H472Q482 88 482 98V142" marker-end="url(#wl-ah)"/>
+<line class="e" x1="482" y1="199" x2="482" y2="226" marker-end="url(#wl-ah)"/>
+<path class="ek" d="M401 256H168Q158 256 158 266V308" marker-end="url(#wl-ahk)"/>
+<text class="lb" x="270" y="246">git push</text>
+<line class="e" x1="158" y1="367" x2="158" y2="394" marker-end="url(#wl-ah)"/>
+<line class="eg" x1="158" y1="451" x2="158" y2="476" marker-end="url(#wl-ahg)"/>
+<text class="lg" x="170" y="469" style="text-anchor:start">green</text>
+<path class="er" d="M239 424H472Q482 424 482 414V288" marker-end="url(#wl-ahr)"/>
+<text class="lr" x="494" y="350" style="text-anchor:start">red: fix and</text>
+<text class="lr" x="494" y="368" style="text-anchor:start">push again</text>
+<line class="eg" x1="158" y1="535" x2="158" y2="560" marker-end="url(#wl-ahg)"/>
+<!-- steps -->
+<rect class="cld" x="78" y="62" width="160" height="52" rx="6"/>
+<text class="tc b" x="158" y="84">Issue</text><text class="tc" x="158" y="103">what and why</text>
+<circle class="nc" cx="80" cy="64" r="11"/><text class="ntc" x="80" y="68">1</text>
+<rect class="loc" x="402" y="146" width="160" height="52" rx="6"/>
+<text class="tl b" x="482" y="168">Branch</text><text class="tl" x="482" y="187">from main</text>
+<circle class="nl" cx="404" cy="148" r="11"/><text class="nt" x="404" y="152">2</text>
+<rect class="loc" x="402" y="230" width="160" height="52" rx="6"/>
+<text class="tl b" x="482" y="252">Commits</text><text class="tl" x="482" y="271">small, checked locally</text>
+<circle class="nl" cx="404" cy="232" r="11"/><text class="nt" x="404" y="236">3</text>
+<rect class="cld" x="78" y="314" width="160" height="52" rx="6"/>
+<text class="tc b" x="158" y="336">Pull request</text><text class="tc" x="158" y="355">to main</text>
+<circle class="nc" cx="80" cy="316" r="11"/><text class="ntc" x="80" y="320">4</text>
+<rect class="cld" x="78" y="398" width="160" height="52" rx="6"/>
+<text class="tc b" x="158" y="420">CI checks</text><text class="tc" x="158" y="439">automatic</text>
+<circle class="nc" cx="80" cy="400" r="11"/><text class="ntc" x="80" y="404">5</text>
+<rect class="out" x="78" y="482" width="160" height="52" rx="6"/>
+<text class="to b" x="158" y="504">Merge</text><text class="to" x="158" y="523">after review</text>
+<circle class="no" cx="80" cy="484" r="11"/><text class="nto" x="80" y="488">6</text>
+<!-- outcome -->
+<rect class="out" x="78" y="566" width="160" height="52" rx="26"/>
+<text class="to b" x="158" y="588">main updated</text><text class="to" x="158" y="607">docs site rebuilt</text>
+</svg>
