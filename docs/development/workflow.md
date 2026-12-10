@@ -137,7 +137,7 @@ The Vitis workflow is the exception: Vitis HLS is large and needs a licence, so 
 
 - **Dependabot** checks every week for new versions of the Python packages and of the GitHub Actions the workflows use, and opens a PR to update them. CI tests the update like any other change; a maintainer merges it.
 - **CODEOWNERS** assigns a reviewer to every PR automatically.
-- **Branch protection** on `main` blocks direct pushes and requires `ci-ok` to pass before merging.
+- **Branch protection** on `main` blocks direct pushes and requires `ci-ok` to pass and 1 approving review before merging. Repository admins can bypass the review on pull requests only.
 
 ## Releases
 
