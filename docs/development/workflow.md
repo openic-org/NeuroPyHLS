@@ -103,7 +103,7 @@ Four workflows live in `.github/workflows/`. The first three start only when the
 | `ci.yml` | Any `.py` file, notebooks or project files change | Lint, type check, unit tests and a run of every notebook, on two Python versions | Yes, through `ci-ok` |
 | `bambu.yml` | Compiler, RTL or golden files change | Installs Bambu and Verilator, runs the end-to-end tests | Not yet |
 | `docs.yml` | Docs change | Builds the site on PRs; builds and publishes it on `main` | No |
-| `vitis.yml` | Started by hand from the Actions tab | Vitis HLS tests on our own licensed machine (placeholder, no machine yet) | No |
+| `vitis.yml` | Started by hand from the Actions tab | Vitis HLS tests on our own machine (placeholder: Vitis is optional, end of the CAP26 project at the earliest) | No |
 
 You see the results at the bottom of the PR page: a green tick, a red cross, or a yellow dot while running. Click **Details** next to a failed check to read its log.
 
@@ -141,4 +141,18 @@ The Vitis workflow is the exception: Vitis HLS is large and needs a licence, so 
 
 ## Releases
 
-Versions follow [Semantic Versioning](https://semver.org/): `MAJOR.MINOR.PATCH`. The first release, `v0.1.0`, closes milestone 1. A release is a git tag on `main` plus a changelog entry.
+Versions follow [Semantic Versioning](https://semver.org/): `MAJOR.MINOR.PATCH`. The first release, `v0.1.0`, closes milestone T1. A release is a git tag on `main` plus a changelog entry.
+
+Papers are tracked apart from releases. Each paper gets an extra tag on the version its results rely on, for example `paper/biocas2027`, so its numbers can be reproduced later.
+
+## Milestones
+
+Every issue belongs to one [GitHub milestone](https://github.com/openic-org/NeuroPyHLS/milestones). The milestones of the CAP26 project (December 2026 – March 2028) run in three tracks:
+
+| Track | Milestones | What closes them |
+|---|---|---|
+| **T**: tool releases | T1 v0.1.0 baseline flow · T2 v0.2.0 multi-kernel + FPGA · T3 v0.3.0 direct path, first results · T4 v1.0.0 | A tagged release |
+| **D**: direct-path groundwork | D1 prior-art survey · D2 design note (scheduling, binding, ASMD) · D3 prototype · D4 direct vs Bambu comparison | A survey, a design note, working code, a comparison |
+| **P / TR / J**: papers and reports | P1a literature + algorithm set · TR1 technical report 1 · P1b results freeze · P1 BioCAS 2027 · P2 LASCAS 2028 · TR2 technical report 2 · J1 TBioCAS + project end | A submission or a report |
+
+The due dates are on the milestones page. Each issue has an owner (its assignee); shared issues list everyone working on them.

@@ -50,19 +50,19 @@ The package follows the compiler's stages. Both flows share the front half; they
 --8<-- "docs/assets/diagrams/package-stages.svg"
 </div>
 
-In the **Status** column, *milestone 1* means a first version that handles the milestone 1 example, the bandpass filter + threshold-crossing kernel, is done or being written. Each stage keeps growing after that, with more kernels and features in later milestones.
+In the **Status** column, *T1* means a first version that handles the T1 example (milestone T1, release v0.1.0), the bandpass filter + threshold-crossing kernel, is done or being written. Each stage keeps growing after that, with more kernels and features in later milestones (see [Milestones](workflow.md#milestones)).
 
 | Folder | Role | Status (Dec 2026) |
 |---|---|---|
 | `data/` | List, download and load recordings (`neuropyhls.data`) | Working for the Quiroga simulator |
-| `frontend/` | Read a Python kernel and build the IR | Milestone 1: first version for the example kernel |
-| `ir/` | The intermediate representation shared by both flows | Milestone 1: first version for the example kernel |
-| `passes/` | Analysis and transformations on the IR (profiling, fixed point) | Milestone 1: profiling and fixed point for the example kernel |
-| `backends/direct/` | IR → Verilog with no C++ step: the project's main goal | Later milestones |
-| `backends/bambu/` | IR → HLS C++ → Verilog through Bambu | Milestone 1: the example kernel through Bambu |
-| `backends/vitis/` | IR → HLS C++ → Verilog through Vitis HLS | Milestone 2 |
-| `verify/` | Error, SNR and detection metrics against golden vectors | Metrics done; C and RTL simulation in milestone 1 |
-| `cli.py` | The `neuropyhls` command | `fetch` and `fetch-sources` work; the rest is milestone 1 onwards |
+| `frontend/` | Read a Python kernel and build the IR | T1: first version for the example kernel |
+| `ir/` | The intermediate representation shared by both flows | T1: first version for the example kernel |
+| `passes/` | Analysis and transformations on the IR (profiling, fixed point) | T1: profiling and fixed point for the example kernel |
+| `backends/direct/` | IR → Verilog with no C++ step: the project's main goal | Design in D1–D2, prototype in D3, first results in T3 |
+| `backends/bambu/` | IR → HLS C++ → Verilog through Bambu | T1: the example kernel through Bambu |
+| `backends/vitis/` | IR → HLS C++ → Verilog through Vitis HLS | Optional, T4 at the earliest |
+| `verify/` | Error, SNR and detection metrics against golden vectors | Metrics done; C and RTL simulation in T1 |
+| `cli.py` | The `neuropyhls` command | `fetch` and `fetch-sources` work; the rest from T1 onwards |
 
 ## Where things go
 

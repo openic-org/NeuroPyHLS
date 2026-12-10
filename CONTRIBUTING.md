@@ -69,7 +69,7 @@ AI tools are allowed, under the rules in [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.
 
 ## Releases
 
-The project uses [Semantic Versioning](https://semver.org/). `0.1.0` is tagged at the end of the first CAP26 project. Until 1.0, minor versions may break interfaces.
+The project uses [Semantic Versioning](https://semver.org/). `0.1.0` is tagged when milestone T1 (the baseline flow) closes. Each paper also gets a tag on the version it relies on, for example `paper/biocas2027`. Until 1.0, minor versions may break interfaces.
 
 ## Maintainer setup on GitHub (one-off)
 
@@ -86,6 +86,7 @@ These settings are made in the GitHub web interface by an org or repo admin.
    - *NeuroPyHLS Investigators*: Maintain;
    - *NeuroPyHLS Students*: Write.
 4. **Labels:**
-   - `type:` bug, feature, docs, chore, research;
-   - `area:` frontend, ir, passes, backend-bambu, backend-vitis, verify, rtl, docs, code-db, lit-db, ci.
-5. **Milestones:** see the CAP26 timeline.
+   - `type:` bug, feature, docs, chore, research, writing;
+   - `area:` frontend, ir, passes, backend-bambu, backend-vitis, verify, rtl, fpga, data, docs, code-db, lit-db, ci;
+   - `site:` PUCP, for work built or tested at PUCP.
+5. **Milestones:** three tracks, T (tool releases), D (direct-path groundwork) and P/TR/J (papers and reports), on the [milestones page](https://github.com/openic-org/NeuroPyHLS/milestones). The [development flow](https://openic-org.github.io/NeuroPyHLS/development/workflow/#milestones) page explains them.

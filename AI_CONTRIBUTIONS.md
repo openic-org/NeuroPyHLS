@@ -69,3 +69,5 @@ Investigators and students may use AI assistants, including Claude or any other 
 | 2026-11-11 | Quiroga simulator registered as a dataset; attributed CC BY golden-vector excerpt for bandpass-threshold; VS Code setup and notebook workflow | Claude Opus 5.5 | M. Monge |
 | 2026-11-12 | `neuropyhls.data.plot`, Quiroga exploration notebook (`01_quiroga_explore.py`), fresh-clone plotting instructions; matplotlib added to the dev group | Claude Opus 5.5 | M. Monge |
 | 2026-12-08 | Developer docs: how we work, repository layout, development flow and CI, tools, Algorithm Atlas tutorial; seven theme-aware SVG diagrams and a Mermaid styling script (`docs/javascripts/mermaid-style.js`) | Claude Opus 5.5 | M. Monge |
+| 2026-12-09 | CI fix (lint `.py` anywhere, run the notebooks; PR #48); publication plan turned into 15 GitHub milestones (T/D/P/J tracks) and issues #49–#76 | Claude Opus 5.5 | M. Monge |
+| 2026-12-10 | Issue owners proposed per milestone (assignments decided by the lead); docs synced with the plan: ASMD, optional Vitis, FPGA-only scope of CAP26, milestone tracks, FPGA boards | Claude Opus 5.5 | M. Monge |

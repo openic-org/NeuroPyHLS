@@ -14,8 +14,8 @@ version: 0.1.0.dev0
 date-released: "2026-10-30"
 abstract: >-
   NeuroPyHLS is a high-level synthesis compiler that lowers neural-signal algorithms written in
-  Python directly to Verilog, without a C++ step. A baseline flow through HLS C++ and Bambu or
-  Vitis HLS is used to verify it and compare against it.
+  Python directly to Verilog, without a C++ step. A baseline flow through HLS C++ and Bambu is
+  used to verify it and compare against it.
 keywords:
   - high-level synthesis
   - Python to Verilog

@@ -14,11 +14,12 @@ You assist the project lead (Manuel Monge).
 ## Project
 
 NeuroPyHLS is a high-level synthesis compiler that takes neural-signal algorithms **directly from Python to Verilog, with no C++ step**. That direct flow is the main goal, and it doesn't exist yet: building it is the project.
-- **Direct flow** (`backends/direct/`): IR → scheduling → binding → FSM/datapath → Verilog.
-- **Baseline flow** (`backends/bambu/`, `backends/vitis/`): IR → HLS C++ → Bambu (first) or Vitis HLS (second), run as external programs. It exists to test the direct flow and compare against it.
+- **Direct flow** (`backends/direct/`): IR → scheduling → binding → ASMD (algorithmic state machine with datapath) → Verilog.
+- **Baseline flow** (`backends/bambu/`, `backends/vitis/`): IR → HLS C++ → Bambu, run as an external program. Vitis HLS is optional: kept for the end of the CAP26 project (T4), and the project may use Bambu alone. It exists to test the direct flow and compare against it.
 - **Shared:** frontend, profiling, IR, golden vectors, verification. Stages: `analyse → profile → port --flow direct|bambu|vitis → verify → compare`.
 - Call the flows "direct" and "baseline" everywhere: code, CLI, docs, results.
-- **Targets:** FPGA and ASIC. The flow stops at Verilog for now.
+- **Targets:** FPGA and ASIC. The CAP26 project (to March 2028) and its papers cover FPGA only: Kuntur (Lattice CrossLink-NX) and Arty A7-100T at MN, DE0-Nano and DE2-115 at PUCP. ASIC work comes after CAP26. The flow stops at Verilog for now.
+- **Milestones:** T1–T4 tool releases, D1–D4 direct-path groundwork, P/TR/J papers and reports. Each paper gets a tag on the version it relies on (e.g. `paper/biocas2027`).
 - **First kernel:** bandpass filter followed by threshold-crossing detection, through both flows, with SpikeInterface as the reference (`examples/sources.toml`).
 
 ## Commands

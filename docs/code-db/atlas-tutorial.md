@@ -50,7 +50,7 @@ Deeper means more complete but also noisier: at depth 3 you start to see shared 
 
 ## Walkthrough 1: inspect an algorithm
 
-Use the milestone 1 kernel as an example.
+Use the T1 kernel (bandpass filter + threshold crossing) as an example.
 
 1. Keep the view on **By algorithm**.
 2. Type `by_channel` in the search box and click **by_channel** under *peak detection*.
