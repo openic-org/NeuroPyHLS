@@ -8,15 +8,15 @@
 NeuroPyHLS has three parts:
 
 1. **A direct Python → Verilog HLS compiler (the main goal).** A neural-signal algorithm written in Python is lowered straight to a Verilog kernel, with no C++ step. NeuroPyHLS does the scheduling, resource binding and control generation itself. This path is under development; building it is what the project is about.
-2. **A baseline flow, Python → HLS C++ → Verilog.** The same Python kernel is ported to HLS C++ and synthesized with Bambu (or Vitis HLS). It acts as the reference the direct compiler is tested and compared against: same inputs, same golden vectors, and a side-by-side comparison of accuracy, latency, throughput and resources.
+2. **A baseline flow, Python → HLS C++ → Verilog.** The same Python kernel is ported to HLS C++ and synthesized with Bambu (Vitis HLS is an optional second tool). It acts as the reference the direct compiler is tested and compared against: same inputs, same golden vectors, and a side-by-side comparison of accuracy, latency, throughput and resources.
 3. **A research environment.** It holds the code databases, the literature database, notebooks and results behind both flows.
 
-Both flows share the frontend, profiling, IR, golden vectors and verification. Only the back half differs, so any difference in results comes from the compiler itself. The targets are FPGA and ASIC; for now both flows stop at Verilog.
+Both flows share the frontend, profiling, IR, golden vectors and verification. Only the back half differs, so any difference in results comes from the compiler itself. The targets are FPGA and ASIC. The first phase, the CAP26 project (to March 2028), covers FPGA only; ASIC work comes after it. For now both flows stop at Verilog.
 
 ```
-                                           ┌─► direct:   schedule ─► bind ─► FSM/datapath ─► Verilog (A)
+                                           ┌─► direct:   schedule ─► bind ─► ASMD ─────────► Verilog (A)
 Python kernel ─► analyse ─► profile ─► IR ─┤
-                                           └─► baseline: HLS C++ ─► Bambu / Vitis HLS ─────► Verilog (B)
+                                           └─► baseline: HLS C++ ─► Bambu (or Vitis HLS) ──► Verilog (B)
 
 verify:   Python  vs  RTL sim (A)  vs  C sim + RTL sim (B)        compare:  A vs B
 ```

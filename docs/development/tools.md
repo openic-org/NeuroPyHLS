@@ -88,10 +88,23 @@ Groups other than the core are for developing the project; someone who only inst
 | Tool | What it does | Installed | Configured in | You use it as |
 |---|---|---|---|---|
 | **pytest** | Finds and runs the tests; markers select groups | `uv sync` (`dev` group) | `pyproject.toml` `[tool.pytest.ini_options]`; `tests/conftest.py` marks each test by its folder and skips it if a tool it needs is missing | `uv run pytest -m unit` |
-| **Verilator** | Turns Verilog into a fast, cycle-accurate C++ simulator | By hand (Linux package); `apt-get` in CI | none yet | Called by the verification stage to simulate the RTL against the golden vectors (milestone 1). Today `pytest -m bambu` only checks that it is installed |
-| **Bambu** | Open-source HLS from PoliMi: C/C++ → Verilog (baseline flow) | By hand (AppImage); downloaded in CI | none yet; options will live in `backends/bambu/` | `neuropyhls port --flow bambu` (milestone 1). Today `pytest -m bambu` only checks that it runs |
-| **Vitis HLS** | AMD's commercial HLS tool, a second baseline (optional, licensed) | By hand, on a licensed machine | none yet | `pytest -m vitis` checks that `vitis-run` is installed (milestone 2) |
+| **Verilator** | Turns Verilog into a fast, cycle-accurate C++ simulator | By hand (Linux package); `apt-get` in CI | none yet | Called by the verification stage to simulate the RTL against the golden vectors (T1). Today `pytest -m bambu` only checks that it is installed |
+| **Bambu** | Open-source HLS from PoliMi: C/C++ → Verilog (baseline flow) | By hand (AppImage); downloaded in CI | none yet; options will live in `backends/bambu/` | `neuropyhls port --flow bambu` (T1). Today `pytest -m bambu` only checks that it runs |
+| **Vitis HLS** | AMD's commercial HLS tool, an optional second baseline, kept for the end of the CAP26 project | By hand, on a licensed machine | none yet | `pytest -m vitis` checks that `vitis-run` is installed (T4, if used) |
 | **cocotb** | Writes Verilog testbenches in Python | `uv sync --group rtl` | none yet | Later milestones |
+
+### FPGA boards and vendor tools
+
+Within the CAP26 project the hardware results are FPGA only. Each kernel is built and checked on four boards, split between two sites. The build flows arrive with v0.2.0 (milestone T2: #54, #55, #56, with the on-board harness in #57).
+
+| Board | FPGA | Toolchain | Built at |
+|---|---|---|---|
+| **Kuntur** (OpenIC wireless headstage) | Lattice CrossLink-NX LIFCL-17-7UWG72C | Lattice Radiant, or the open flow Yosys + nextpnr-nexus | MN |
+| **Digilent Arty A7-100T** | AMD Artix-7 XC7A100T | AMD Vivado (takes the Verilog from Bambu or the direct flow) | MN |
+| **Terasic DE0-Nano** | Intel Cyclone IV E EP4CE22F17C6 | Intel Quartus Prime Lite | PUCP |
+| **Terasic DE2-115** | Intel Cyclone IV E EP4CE115F29C7 | Intel Quartus Prime Lite | PUCP |
+
+The vendor tools are installed by hand on the machine connected to each board; they are not run in CI. ASIC flows come after the CAP26 project.
 
 ### Notebooks and editor
 
