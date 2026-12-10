@@ -80,7 +80,8 @@ These settings are made in the GitHub web interface by an org or repo admin.
    - require a pull request;
    - require status checks `ci-ok` (from `ci.yml`);
    - block force pushes;
-   - add "1 approving review" once there are several contributors.
+   - require 1 approving review, with dismissal of reviews limited to the lead;
+   - bypass list: the *Repository admin* role, for pull requests only (the lead can merge their own PRs once `ci-ok` passes, but cannot push to `main` directly).
 3. **Teams** in the `openic-org` organisation:
    - *NeuroPyHLS Maintainers*: Admin;
    - *NeuroPyHLS Investigators*: Maintain;
